@@ -28,9 +28,9 @@
 
 <div align="center"><i>精选视频资源，网盘直链分享</i></div>
 
-| # | 资源名称 | 简介 | 链接 | 提取码 |
-|:---:|:---|:---|:---:|:---:|
-| 1 | 🎬 肖申克的救赎 The Shawshank Redemption (1994) | HD720P · X264 · AAC · 中英双字 | [夸克网盘](https://pan.quark.cn/s/b41494782ad8?pwd=XJ3n) | `XJ3n` |
+| # | 资源名称 | 简介 | 链接 |
+|:---:|:---|:---|:---:|
+| 1 | 🎬 肖申克的救赎 The Shawshank Redemption (1994) | HD720P · X264 · AAC · 中英双字 | [夸克网盘](https://pan.quark.cn/s/b41494782ad8?pwd=XJ3n) |
 
 ---
 
