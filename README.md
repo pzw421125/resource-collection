@@ -261,10 +261,13 @@
 
 <div align="center"><i>实用软件与工具</i></div>
 
-| # | 软件名称 | 平台 | 简介 | 链接 | 提取码 |
-|:---:|:---|:---:|:---|:---:|:---:|
-| 1 | _示例软件_ | Win / Mac | _一句话简介_ | [网盘链接](#) | `abcd` |
-| 2 |  |  |  |  |  |
+| # | 资源名称 | 简介 | 链接 |
+|:---:|:---|:---|:---:|
+| 1 | 🎬 HyperFrames | 动效/视频渲染工具 安装包 | [夸克网盘](https://pan.quark.cn/s/eb3c40be96bb?pwd=fjqJ) |
+| 2 | 🖥️ MobaXterm v26.3 | 远程终端工具（Windows） | [夸克网盘](https://pan.quark.cn/s/bb9123949439?pwd=A4JB) |
+| 3 | 🗄️ Navicat 17 | 数据库管理工具 | [夸克网盘](https://pan.quark.cn/s/361cb295c1d3?pwd=Ep5Z) |
+| 4 | 🌐 v2rayN | 代理客户端（Windows 64位） | [夸克网盘](https://pan.quark.cn/s/309234efa731?pwd=pVRj) |
+| 5 | 🌐 Shadowrocket | 代理客户端（Windows 64位） | [夸克网盘](https://pan.quark.cn/s/1b2b86455c7a?pwd=GWGe) |
 
 ---
 
