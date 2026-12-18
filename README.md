@@ -71,6 +71,7 @@
 |:---:|:---|:---|:---:|
 | 1 | 📜 各地方志 | 全国各地方志合集 | [夸克网盘](https://pan.quark.cn/s/d8f655415c38) |
 | 2 | 📜 一统志、图志、方舆考证 | 一统志、图志、方舆考证典籍 | [夸克网盘](https://pan.quark.cn/s/eefb57389caa) |
+| 3 | 🩺 中医古籍库（从《黄帝内经》到《本草纲目》） | 338 部中医古籍，手机/电脑均可打开 | [在线访问](https://tcm-classics-library-83016.app.workbuddy.host/?sharecode=IF2QPQTNPP) |
 
 ---
 
