@@ -268,6 +268,7 @@
 | 3 | 🗄️ Navicat 17 | 数据库管理工具 | [夸克网盘](https://pan.quark.cn/s/361cb295c1d3?pwd=Ep5Z) |
 | 4 | 🌐 v2rayN | 代理客户端（Windows 64位） | [夸克网盘](https://pan.quark.cn/s/309234efa731?pwd=pVRj) |
 | 5 | 🌐 Shadowrocket | 代理客户端（Windows 64位） | [夸克网盘](https://pan.quark.cn/s/1b2b86455c7a?pwd=GWGe) |
+| 6 | ⬇️ Mister Download Manager v0.5.2 | 下载管理器 安装包 | [夸克网盘](https://pan.quark.cn/s/10bacb2d7638?pwd=Rd7W) |
 
 ---
 
