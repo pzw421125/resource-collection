@@ -12,7 +12,7 @@
 | 价格 | 年付套餐常年 **$10~$30/年**（1C / 1GB~2GB 内存 / 20~50GB 硬盘 / 2~3TB 流量），几乎是最便宜的带独立公网 IP 的 VPS |
 | 网络 | 美国洛杉矶等机房，到国内的延迟一般 150~250ms；部分套餐是 9929 / CMIN2 回程会好些 |
 | 优势 | 独立 IPv4、可装任意系统（Debian / Ubuntu / CentOS）、不限流量的套餐也不少 |
-| 购买 | [racknerd.com](https://www.racknerd.com/) → 选套餐 → 系统选 **Debian 11/12** 或 **Ubuntu 22.04** → 下单（支付宝/PayPal/信用卡）→ 邮件收到 root 密码和 IP |
+| 购买 | [RackNerd 购买链接（含优惠）](https://my.racknerd.com/aff.php?aff=5771) → 选套餐 → 系统选 **Debian 11/12** 或 **Ubuntu 22.04** → 下单（支付宝/PayPal/信用卡）→ 邮件收到 root 密码和 IP |
 
 > 系统建议：**Debian 11/12** 或 **Ubuntu 20.04/22.04**（内核自带 BBR，无需换内核）。
 > 如果买的是 CentOS 7 系统，记得先按「yum 源修复」处理（见下文）。
