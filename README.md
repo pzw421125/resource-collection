@@ -50,6 +50,7 @@
 | # | 资源名称 | 简介 | 链接 |
 |:---:|:---|:---|:---:|
 | 1 | 🎵 Suno + Suno Studio AI 保姆级讲解 | 共 8 节 + 额外快速教程 | [夸克网盘](https://pan.quark.cn/s/8e5f83ca48cb?pwd=6E4a) |
+| 2 | 🧮 PhysicsBoard 互动物理白板 | 12 个物理互动课程（AP / NGSS）· 动画演示、语音讲解、PDF 讲义 | [在线访问](https://phy.xiaohan.dev/#catalog) |
 
 ---
 
