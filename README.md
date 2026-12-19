@@ -51,6 +51,7 @@
 |:---:|:---|:---|:---:|
 | 1 | 🎵 Suno + Suno Studio AI 保姆级讲解 | 共 8 节 + 额外快速教程 | [夸克网盘](https://pan.quark.cn/s/8e5f83ca48cb?pwd=6E4a) |
 | 2 | 🧮 PhysicsBoard 互动物理白板 | 12 个物理互动课程（AP / NGSS）· 动画演示、语音讲解、PDF 讲义 | [在线访问](https://phy.xiaohan.dev/#catalog) |
+| 3 | 🖥️ RackNerd VPS 自建 Xray Reality 节点方案 | 便宜的带公网 IP VPS · 一步步搭 VLESS+Reality 代理 | [查看方案](https://github.com/pzw421125/resource-collection/blob/main/VPS%E6%90%AD%E5%BB%BAXray-Reality%E6%96%B9%E6%A1%88.md) |
 
 ---
 
